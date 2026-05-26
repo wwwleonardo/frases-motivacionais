@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(140, 31, 157);
+        }
+        div{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 50vh;
+        }
+        fieldset{
+            width: 500px;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: none;
+            box-shadow: 10px 10px 30px black;
+            position: relative;
+            background-color: rgb(169, 145, 145);
+        }
+        .painel{
+            border-radius: 10px;
+             width: 500px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: none;
+            background-color: rgb(84, 65, 65);
+            box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1) ;
+        }
+        legend{
+            font-size: 30px;
+            font-weight: bold;
+            color:white;
+        }
+        button{
+            position: absolute;
+            bottom: 1em;
+            left: 2em;
+            width: 100px;
+            height: 50px;
+            border: none;
+            box-shadow: 0px 10px 30px black;
+        }
+        p{
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+        <div>
+            <fieldset>
+                <legend>Frases Motivacionais</legend>
+                <section>
+                    <fieldset class="painel" >
+                         <p class="frase" ></p>
+                    </fieldset>
+                   
+                </section>
+                <button onclick="mostrarFrase()" >Próxima Frase</button>
+            </fieldset>
+        </div>
+
+
+        <script>
+            let frases = [];
+            frases.push("Acredite em si mesmo e todo o resto virá naturalmente.");
+            frases.push("O sucesso é a soma de pequenos esforços repetidos dia após dia.");
+            frases.push("Acredite em si mesmo e todo o resto virá naturalmente.");
+            frases.push("A única maneira de fazer um excelente trabalho é amar o que você faz.");
+            frases.push("Não espere por oportunidades, crie-as.");
+            frases.push("O futuro pertence àqueles que acreditam na beleza de seus sonhos.");
+            frases.push("A persistência é o caminho do êxito.");
+            frases.push("O único lugar onde o sucesso vem antes do trabalho é no dicionário.");
+            frases.push("Acredite que você pode e você já está no meio do caminho.");
+            frases.push("O sucesso é a soma de pequenos esforços repetidos dia após dia.");
+            frases.push("A única maneira de fazer um excelente trabalho é amar o que você faz.");
+            function mostrarFrase(){
+                document.querySelector(".frase").innerHTML = frases[Math.floor(Math.random() * frases.length )];
+            }
+        </script>
+</body>
+</html>
